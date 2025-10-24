@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel & Tourism Landing Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Explore the World with Ease</h1>
+        <p>Discover amazing destinations and book your dream vacation today!</p>
+        <a href="#booking" class="cta-btn">Book Now</a>
+      </div>
+    </section>
+
+    <!-- Value Proposition -->
+    <section class="value-prop">
+      <h2>Why Choose Us?</h2>
+      <p>
+        Curated travel experiences with personalized itineraries and 24/7
+        support.
+      </p>
+      <ul>
+        <li>Exclusive deals you won’t find anywhere else</li>
+        <li>Hassle-free booking and cancellation</li>
+        <li>Expert travel guidance</li>
+      </ul>
+    </section>
+
+    <!-- Problem & Solution -->
+    <section class="problem-solution">
+      <div class="problem">
+        <h3>Planning travel is stressful</h3>
+        <p>
+          Endless searches, unreliable bookings, and hidden costs make vacations
+          stressful.
+        </p>
+      </div>
+      <div class="solution">
+        <h3>Our Solution</h3>
+        <p>
+          We simplify travel with curated packages, secure payments, and instant
+          confirmations.
+        </p>
+        <img
+          src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80"
+          alt="Travel demo"
+        />
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+      <h2>Our Features</h2>
+      <div class="feature-grid">
+        <div class="feature-item">
+          <img
+            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=100&q=80"
+            alt="Custom Packages"
+          />
+          <h4>Custom Packages</h4>
+          <p>Tailored trips for every traveler’s needs.</p>
+        </div>
+        <div class="feature-item">
+          <img
+            src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=100&q=80"
+            alt="24/7 Support"
+          />
+          <h4>24/7 Support</h4>
+          <p>Our travel experts are always ready to assist you.</p>
+        </div>
+
+        <div class="feature-item">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/190/190411.png"
+            alt="Best Price Guarantee"
+            width="100"
+            height="100"
+          />
+          <h4>Best Price Guarantee</h4>
+          <p>Get the best deals without hidden fees.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <h2>What Our Travelers Say</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial">
+          <img
+            src="https://randomuser.me/api/portraits/women/68.jpg"
+            alt="User 1"
+          />
+          <p>
+            "An amazing experience! Booking was effortless and our trip was
+            perfect."
+          </p>
+          <h4>– Sarah L.</h4>
+        </div>
+        <div class="testimonial">
+          <img
+            src="https://randomuser.me/api/portraits/men/45.jpg"
+            alt="User 2"
+          />
+          <p>
+            "Highly recommended! The curated package saved us time and money."
+          </p>
+          <h4>– James M.</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Signals -->
+    <section class="trust">
+      <h2>Trusted & Secure</h2>
+      <div class="trust-grid">
+        <div class="trust-item">
+          <h4>SSL Secured</h4>
+          <p>All payments are safe and encrypted.</p>
+        </div>
+        <div class="trust-item">
+          <h4>30-Day Money-Back Guarantee</h4>
+          <p>If you’re not satisfied, we offer a full refund.</p>
+        </div>
+        <div class="trust-item">
+          <h4>Awards & Recognition</h4>
+          <p>Recognized as a top travel service provider.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="lead-form" id="booking">
+      <h2>Book Your Trip Now</h2>
+      <form id="bookingForm">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <select name="destination" required>
+          <option value="">Choose Destination</option>
+          <option value="paris">Paris</option>
+          <option value="bali">Bali</option>
+          <option value="maldives">Maldives</option>
+        </select>
+        <button type="submit">Get Deals</button>
+      </form>
+      <p id="formMessage"></p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h4>How does booking work?</h4>
+        <p>
+          Select your package, provide your details, and receive instant
+          confirmation.
+        </p>
+      </div>
+      <div class="faq-item">
+        <h4>Can I cancel anytime?</h4>
+        <p>Yes, we offer flexible cancellation policies for all packages.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Do I need a credit card?</h4>
+        <p>No, we offer multiple payment options including PayPal and UPI.</p>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+      <h2>Ready to Travel?</h2>
+      <a href="#booking" class="cta-btn">Book Now</a>
+    </section>
+
+    <!-- Countdown -->
+    <section class="countdown">
+      <h2>Exclusive Deals End In:</h2>
+      <div id="timer">
+        <span id="days">00</span> Days <span id="hours">00</span> Hours
+        <span id="minutes">00</span> Minutes
+        <span id="seconds">00</span> Seconds
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
